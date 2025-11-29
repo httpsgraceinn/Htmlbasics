@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Click the Button Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-align: center;
+      padding: 50px;
+      min-height: 100vh;
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 40px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+    button {
+      font-size: 1.5em;
+      padding: 20px 40px;
+      border-radius: 15px;
+      border: none;
+      cursor: pointer;
+      background-color: #ff6b6b;
+      color: white;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+      transition: background-color 0.4s;
+    }
+    button:hover {
+      background-color: #ff4757;
+    }
+    #score {
+      font-size: 2em;
+      margin-top: 40px;
+      font-weight: bold;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+<body>
+  <h1>Click the Button Game</h1>
+  <button id="clickBtn">Click me!</button>
+  <div id="score">Clicks: 0</div>
+
+  <script>
+    let count = 0;
+    const btn = document.getElementById('clickBtn');
+    const score = document.getElementById('score');
+
+    btn.addEventListener('click', () => {
+      count++;
+      score.textContent = `Clicks: ${count}`;
+
+      // Change button color randomly on each click
+      const colors = ['#ff6b6b', '#ffa502', '#2ed573', '#1e90ff', '#3742fa'];
+      const randomColor = colors[Math.floor(Math.random() * colors.length)];
+      btn.style.backgroundColor = randomColor;
+    });
+  </script>
+</body>
+</html>

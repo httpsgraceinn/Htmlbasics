@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About HTML - DPS Grade 8 IT Exhibition</title>
+    <style>
+        body { 
+            font-family: 'Arial', sans-serif; 
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%); 
+            color: #333; 
+            margin: 0; 
+            padding: 20px; 
+            text-align: center;
+            min-height: 100vh;
+        }
+        h1 { 
+            color: #ff6b6b; 
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.4); 
+            font-size: 3em; 
+            margin-bottom: 10px;
+        }
+        h2 { 
+            color: #667eea; 
+            font-size: 2em; 
+            margin-top: 40px;
+        }
+        p { 
+            background: rgba(255,255,255,0.95); 
+            padding: 25px; 
+            border-radius: 20px; 
+            margin: 20px auto; 
+            max-width: 700px; 
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2); 
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+        ul { 
+            list-style: none; 
+            padding: 0; 
+            display: flex; 
+            justify-content: center; 
+            flex-wrap: wrap;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        li { 
+            background: rgba(255,255,255,0.9); 
+            margin: 15px; 
+            padding: 25px; 
+            border-radius: 20px; 
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15); 
+            min-width: 250px; 
+            transition: all 0.4s ease;
+            border-left: 5px solid #ff6b6b;
+        }
+        li:hover { 
+            transform: scale(1.05) translateY(-5px); 
+            box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+        }
+        code {
+            background: #f4f4f4; 
+            padding: 5px 10px; 
+            border-radius: 5px; 
+            font-family: monospace; 
+            color: #d63384;
+        }
+        a { 
+            color: #ff6b6b; 
+            text-decoration: none; 
+            font-weight: bold; 
+            font-size: 1.2em;
+            transition: color 0.3s;
+        }
+        a:hover { 
+            color: #667eea; 
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+        .emoji { font-size: 3em; margin: 20px 0; }
+        .back-btn { 
+            display: inline-block; 
+            background: #667eea; 
+            color: white; 
+            padding: 15px 30px; 
+            border-radius: 30px; 
+            margin-top: 30px;
+            box-shadow: 0 4px 12px rgba(102,126,234,0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="emoji">🌐</div>
+    <h1>What is HTML?</h1>
+    
+    <p>HTML stands for <strong>HyperText Markup Language</strong>. It creates the <i>structure</i> of webpages using simple <code>&lt;tags&gt;</code> like headings, paragraphs, and links.</p>
+    
+    <h2>Basic HTML Structure</h2>
+    <ul>
+        <li><strong>&lt;!DOCTYPE html&gt;</strong><br>Declares HTML5 document</li>
+        <li><strong>&lt;html&gt;</strong><br>Root element of page</li>
+        <li><strong>&lt;head&gt;</strong><br>Page info (title, styles)</li>
+        <li><strong>&lt;body&gt;</strong><br>Visible content area</li>
+    </ul>
+    
+    <h2>Common HTML Tags</h2>
+    <ul>
+        <li><code>&lt;h1&gt;Heading&lt;/h1&gt;</code><br>Main title</li>
+        <li><code>&lt;p&gt;Text&lt;/p&gt;</code><br>Paragraph</li>
+        <li><code>&lt;a href="URL"&gt;Link&lt;/a&gt;</code><br>Clickable link</li>
+        <li><code>&lt;ul&gt;&lt;li&gt;Item&lt;/li&gt;&lt;/ul&gt;</code><br>Bullet list</li>
+    </ul>
+    
+    <p>This page demonstrates real HTML tags working together with CSS for beautiful styling! Hover over cards to see smooth animations.</p>
+    
+    <a href="color-changer.html" class="back-btn">← Try it yourself [Gradient changer]</a>
+    <a href="exhibition.html" class="back-btn">← Back to Home</a>
+</body>
+</html>
